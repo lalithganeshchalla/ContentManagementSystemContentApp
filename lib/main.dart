@@ -1,3 +1,4 @@
+import 'package:content_app/splash/splash_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 import 'dart:convert';
@@ -26,9 +27,10 @@ class MyApp extends StatelessWidget {
       title: 'Content Display App',
       theme: ThemeData(
         primarySwatch: Colors.blue,
-        visualDensity: VisualDensity.adaptivePlatformDensity,
+        // visualDensity: VisualDensity.adaptivePlatformDensity,
       ),
-      home: ContentScreen(initialIP: initialIP),
+      home: SplashScreen(),
+      //ContentScreen(initialIP: initialIP),
       debugShowCheckedModeBanner: false,
     );
   }
